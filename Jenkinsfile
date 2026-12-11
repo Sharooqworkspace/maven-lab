@@ -13,7 +13,7 @@ pipeline {
         }
         stage('3. SonarQube Analysis') {
             steps {
-                sh 'mvn sonar:sonar -B -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_b4ff68e9c82b01b07415a0bbce783b70af33a0e7 -Dsonar.scm.disabled=true'
+                sh 'mvn sonar:sonar -B -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_b6142ed6d34d27d766f9fb79ace9dfef487213d0 -Dsonar.scm.disabled=true'
             }
         }
         stage('4. Build Direct to Minikube Engine') {
