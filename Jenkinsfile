@@ -41,7 +41,7 @@ pipeline {
                 timeout(time: 3, unit: 'MINUTES') {
                     // Fixed localhost -> 127.0.0.1 (prevents IPv6 DNS timeouts)
                     // Added -Dsonar.scm.disabled=true to bypass slow git blame scanning
-                    sh 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -B -Dsonar.host.url=http://127.0.0.1:9000 -Dsonar.token=sqa_b6142ed6d34d27d766f9fb79ace9dfef487213d0 -Dsonar.scm.disabled=true'
+                    sh 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -B -Dsonar.host.url=http://127.0.0.1:9000 -Dsonar.token=sqa_2f0ef02f3d19dda1dba02b3c64abe4b392cee1f4 -Dsonar.scm.disabled=true'
                 }
             }
         }
